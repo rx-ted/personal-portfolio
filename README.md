@@ -4,7 +4,7 @@ A bilingual (English / Chinese) personal portfolio/resume site built with **Astr
 
 ## Demo
 
-![Demo 1](https://picx.19981204.xyz/rest/2026/11/ozcr8nk.png)
+![Demo 1](./public/assets/img/portfolio.png)
 ![Demo 2](https://picx.19981204.xyz/rest/2026/11/ka4r8nk.png)
 ![Demo 3](https://picx.19981204.xyz/rest/2026/11/zior8nk.png)
 
@@ -22,7 +22,7 @@ Use this repository as a starting template for your own portfolio:
 
 - Edit `src/data/resume.json` to update profile, experience, projects, skills, and localized content
 - Replace assets in `public/assets/` (avatar, images, CV, etc.) as needed
-- Adjust presentation in `public/css/styles.css` and data assembly in `src/site/index.ts` when extending fields
+- Adjust presentation in `src/styles/` (functionally split CSS, entry `index.css`) and data assembly in `src/site/index.ts` when extending fields
 
 ## Tech Stack
 

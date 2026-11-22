@@ -1,0 +1,53 @@
+/* =====================================================================
+   11. ABOUT
+   ===================================================================== */
+.about__grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: start;
+}
+
+.about__photo {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.about__bio > p + p {
+  margin-top: 1rem;
+}
+
+.about__interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.about__facts {
+  list-style: none;
+  margin-top: 1.5rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.about__facts li {
+  display: flex;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.about__facts dt,
+.about__facts .fact-label {
+  color: var(--muted);
+  min-width: 7rem;
+  font-weight: 500;
+}
+
+.about__facts .fact-value {
+  font-weight: 600;
+}

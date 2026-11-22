@@ -1,0 +1,57 @@
+/* =====================================================================
+   STYLES  —  the look of your site.
+   =====================================================================
+   You usually DON'T need to touch this file. Colours and the font come
+   from the variables at the very top — change those to re-theme the
+   whole site. Everything below them is the layout, which already works.
+
+   Table of contents:
+     1. THEME VARIABLES   ← change colours here (or pick a palette in config.js)
+     2. PALETTES          ← the 7 ready-made accent colours
+     3b. LAYOUT STYLE     ← "soft" / "flat" — switch the whole look
+     3. DARK MODE         ← colours used when dark mode is on
+     4. BASE & RESET
+     5. LAYOUT HELPERS
+     6. SKIP LINK & FOCUS
+     7. NAVBAR
+     8. BUTTONS, PILLS, CHIPS
+     9. HERO + AT-A-GLANCE CARD
+    10. SECTIONS & NUMBERED DIVIDERS
+    11. ABOUT
+    12. NOW
+    13. TIMELINE (experience / education)
+    14. SKILLS
+    15. PROJECTS
+    16. WRITING
+    17. TESTIMONIALS
+    18. CONTACT
+    19. FOOTER
+    20. BACK-TO-TOP & DOT-RAIL
+    21. SCROLL-REVEAL ANIMATION
+    22. RESPONSIVE (phones & tablets)
+    23. PRINT / RESUME STYLES
+   ===================================================================== */
+
+@import "./base/theme.css";
+@import "./base/reset.css";
+@import "./layout/navbar.css";
+@import "./components/buttons-tags.css";
+@import "./components/hero.css";
+@import "./layout/sections.css";
+@import "./components/legal.css";
+@import "./components/about.css";
+@import "./components/now.css";
+@import "./components/timeline.css";
+@import "./components/skills.css";
+@import "./components/projects.css";
+@import "./components/stats.css";
+@import "./components/gallery.css";
+@import "./components/writing.css";
+@import "./components/testimonials.css";
+@import "./components/contact.css";
+@import "./layout/footer.css";
+@import "./components/guide.css";
+@import "./components/overlays.css";
+@import "./utilities/animations.css";
+@import "./utilities/responsive.css";
+@import "./utilities/print.css";

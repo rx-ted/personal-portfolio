@@ -1,0 +1,72 @@
+/* =====================================================================
+   16. WRITING
+   ===================================================================== */
+.writing__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.1rem;
+}
+
+.post {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.3rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--text);
+  transition:
+    transform 0.16s var(--ease),
+    border-color 0.16s,
+    box-shadow 0.16s;
+}
+
+.post:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--accent) 30%, var(--border));
+  box-shadow: var(--shadow-md);
+}
+
+.post__date {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.post__title {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.post__blurb {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.post__more {
+  color: var(--link);
+  font-weight: 600;
+  font-size: 0.88rem;
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.post__more svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  transition: transform 0.15s;
+}
+
+.post:hover .post__more svg {
+  transform: translateX(3px);
+}
+
+.writing__more {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+}

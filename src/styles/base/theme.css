@@ -1,0 +1,174 @@
+/* =====================================================================
+   1. THEME VARIABLES  —  the knobs for your whole site
+   ===================================================================== */
+:root {
+  /* Colours (light mode). Dark-mode versions are in section 3. */
+  --bg: #fbfcfe;
+  /* page background (a hair off-white so white cards pop) */
+  --bg-subtle: #f1f4fa;
+  /* slightly tinted background (cards behind cards) */
+  --card: #ffffff;
+  /* card background */
+  --text: #0f172a;
+  /* main text colour (ink) */
+  --muted: #5b6678;
+  /* secondary / quieter text */
+  --border: #e5e9f2;
+  /* hairlines & card borders */
+
+  /* Shape & spacing */
+  --radius: 16px;
+  /* corner roundness for cards & buttons */
+  --radius-sm: 10px;
+  --max-width: 1080px;
+  /* how wide the content gets on big screens */
+  --gutter: clamp(1.25rem, 5vw, 2.5rem);
+  /* side padding */
+
+  /* Typography. To use a Google Font, see the README "change the font". */
+  --font:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica,
+    Arial, "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+
+  /* Shadows */
+  --shadow-sm:
+    0 1px 2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.07);
+  --shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.12);
+
+  /* Animation timing */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* These get set by the palette below — don't edit here. */
+  --accent: #4f46e5;
+  --accent-2: #818cf8;
+  --link: var(--accent);
+  --highlight: var(--accent);
+  --on-accent: #ffffff;
+  /* text colour that sits on top of the accent */
+}
+
+/* =====================================================================
+   2. PALETTES  —  the 7 ready-made accent colours (choose one in config.js)
+   ---------------------------------------------------------------------
+   --accent   = the strong brand colour (buttons, light-mode links)
+   --accent-2 = a lighter version (used for links/highlights in dark mode)
+   ===================================================================== */
+:root[data-palette="slate"] {
+  --accent: #4f46e5;
+  --accent-2: #a5b4fc;
+}
+
+/* indigo    */
+:root[data-palette="forest"] {
+  --accent: #15803d;
+  --accent-2: #4ade80;
+}
+
+/* green     */
+:root[data-palette="sunset"] {
+  --accent: #ea580c;
+  --accent-2: #fb923c;
+}
+
+/* orange    */
+:root[data-palette="violet"] {
+  --accent: #7c3aed;
+  --accent-2: #c4b5fd;
+}
+
+/* purple    */
+:root[data-palette="rose"] {
+  --accent: #e11d48;
+  --accent-2: #fb7185;
+}
+
+/* rose/pink */
+:root[data-palette="ocean"] {
+  --accent: #0891b2;
+  --accent-2: #22d3ee;
+}
+
+/* cyan/teal */
+:root[data-palette="mono"] {
+  --accent: #52525b;
+  --accent-2: #a1a1aa;
+}
+
+/* neutral   */
+
+/* In light mode, links/highlights use the strong accent. */
+:root {
+  --link: var(--accent);
+  --highlight: var(--accent);
+}
+
+/* =====================================================================
+   3. DARK MODE  —  colours when the moon toggle is on
+   ===================================================================== */
+:root[data-theme="dark"] {
+  --bg: #0b1120;
+  --bg-subtle: #0f172a;
+  --card: #131c31;
+  --text: #e6edf6;
+  --muted: #94a3b8;
+  --border: #25304a;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.45);
+
+  /* In dark mode, links/highlights use the lighter accent for readability. */
+  --link: var(--accent-2);
+  --highlight: var(--accent-2);
+}
+
+/* =====================================================================
+   3b. LAYOUT STYLE  —  switch the whole "look" (a different view)
+   ---------------------------------------------------------------------
+   The palette above changes the colour; this changes the SHAPE & feel.
+   Pick one in config.js  →  theme.style  ("soft" | "flat"), or try them
+   live from the ⌘K command palette / the "Start here" box.
+
+     soft  · the default — rounded corners and gentle shadows
+     flat  · an editorial look — squared corners, hairline borders,
+             no shadows, and a plain (glow-free) hero
+
+   This block sits AFTER dark mode on purpose, so a flat site stays flat
+   in both light and dark. Add your own variant by copying the pattern. */
+:root[data-style="flat"] {
+  --radius: 8px;
+  --radius-sm: 6px;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+}
+
+:root[data-style="flat"] .btn,
+:root[data-style="flat"] .pill,
+:root[data-style="flat"] .chip,
+:root[data-style="flat"] .social-link,
+:root[data-style="flat"] .cmdk-open,
+:root[data-style="flat"] .guide__swatch,
+:root[data-style="flat"] .guide__community {
+  border-radius: 8px;
+}
+
+:root[data-style="flat"] .tag {
+  border-radius: 4px;
+}
+
+:root[data-style="flat"] .hero {
+  background: none;
+}
+
+/* editorial: drop the glow */
+:root[data-style="flat"] .glance::before {
+  display: none;
+}
+
+/* and the accent bar on the card */
+/* Give cards a crisper edge now that the shadows are gone. */
+:root[data-style="flat"] .glance {
+  border-color: color-mix(in srgb, var(--accent) 30%, var(--border));
+}

@@ -1,0 +1,222 @@
+/* =====================================================================
+   19b. "START HERE" GUIDE  (the help box for the site owner)
+   ---------------------------------------------------------------------
+   A friendly, removable note at the top of the page. It only matters to
+   you while you set up — hide it with guide.show:false in config.js.
+   ===================================================================== */
+.guide {
+  position: relative;
+  margin-top: 1.75rem;
+  padding: 1.5rem 1.6rem;
+  border-radius: var(--radius);
+  border: 1px dashed color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: color-mix(in srgb, var(--accent) 7%, var(--card));
+  box-shadow: var(--shadow-sm);
+}
+
+.guide__close {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--muted);
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+
+.guide__close:hover {
+  background: var(--bg-subtle);
+  color: var(--text);
+}
+
+.guide__close svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.guide__eyebrow {
+  color: var(--link);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.guide__title {
+  margin-top: 0.2rem;
+  font-size: 1.25rem;
+  padding-right: 2rem;
+}
+
+.guide__steps {
+  margin: 1rem 0 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.guide__steps li {
+  padding-left: 0.2rem;
+}
+
+.guide code {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.05rem 0.35rem;
+  font-size: 0.85em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.guide a {
+  color: var(--link);
+}
+
+.guide__colours {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1.2rem;
+}
+
+.guide__colours-label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.guide__swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.guide__swatch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    border-color 0.15s,
+    transform 0.1s;
+}
+
+.guide__swatch:hover {
+  background: var(--bg-subtle);
+}
+
+.guide__swatch:active {
+  transform: scale(0.96);
+}
+
+.guide__swatch.is-active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+.guide__swatch-dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 999px;
+}
+
+.guide__swatch-dot--slate {
+  background: #4f46e5;
+}
+
+.guide__swatch-dot--forest {
+  background: #15803d;
+}
+
+.guide__swatch-dot--sunset {
+  background: #ea580c;
+}
+
+.guide__swatch-dot--violet {
+  background: #7c3aed;
+}
+
+.guide__swatch-dot--rose {
+  background: #e11d48;
+}
+
+.guide__swatch-dot--ocean {
+  background: #0891b2;
+}
+
+.guide__swatch-dot--mono {
+  background: #52525b;
+}
+
+.guide__hint {
+  margin-top: 0.9rem;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.guide__next {
+  margin-top: 1.1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--border);
+}
+
+.guide__next-title {
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.guide__next-list {
+  list-style: none;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.guide__next-list strong {
+  color: var(--text);
+}
+
+.guide__community {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.95rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--on-accent);
+  background: var(--accent);
+  box-shadow: var(--shadow-sm);
+}
+
+.guide__community:hover {
+  filter: brightness(1.06);
+  box-shadow: var(--shadow-md);
+}
+
+.guide__foot {
+  margin-top: 0.9rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}

@@ -1,0 +1,81 @@
+/* =====================================================================
+   13. TIMELINE  (experience / education)
+   ===================================================================== */
+.timeline {
+  position: relative;
+  list-style: none;
+  display: grid;
+  gap: 1.6rem;
+}
+
+.timeline__item {
+  position: relative;
+  padding-left: 1.9rem;
+}
+
+.timeline__item::before {
+  /* the vertical line */
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 1.4rem;
+  bottom: -1.6rem;
+  width: 2px;
+  background: var(--border);
+}
+
+.timeline__item:last-child::before {
+  display: none;
+}
+
+.timeline__item::after {
+  /* the dot */
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.45rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--bg);
+  border: 3px solid var(--accent);
+}
+
+.timeline__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.6rem;
+}
+
+.timeline__title {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.timeline__org {
+  color: var(--link);
+  font-weight: 600;
+}
+
+.timeline__dates {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.timeline__bullets {
+  margin: 0.6rem 0 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+  display: grid;
+  gap: 0.3rem;
+}
+
+.timeline__logo {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 5px;
+  object-fit: contain;
+}

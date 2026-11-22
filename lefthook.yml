@@ -1,0 +1,6 @@
+pre-commit:
+  parallel: true
+  commands:
+    biome-check:
+      glob: "*.{js,ts,cjs,mjs,d.cts,d.mts,jsx,tsx,json,jsonc,css,html,astro}"
+      run: pnpm exec biome check --no-errors-on-unmatched --staged

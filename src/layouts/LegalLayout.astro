@@ -1,0 +1,104 @@
+---
+import type { Locale } from '../site';
+import '../styles/index.css';
+
+interface Props {
+  locale: Locale;
+  site: any;
+  title: string;
+  description?: string;
+  slug?: 'terms' | 'privacy';
+  noindex?: boolean;
+}
+
+const { locale, site, title, description, slug, noindex } = Astro.props;
+const ui = site.ui || {};
+const s = site.site || {};
+const pageTitle = `${title} | ${s.title || site.hero?.name || 'rx-ted'}`;
+const desc = description || s.description || '';
+const url = s.url || '';
+const ogImage = s.ogImage || '/assets/img/og-image.png';
+const isZh = locale === 'zh';
+const homeHref = isZh ? '/zh/' : '/';
+const pageHref = slug ? (isZh ? `/zh/${slug}/` : `/${slug}/`) : '/404/';
+const altHref = slug ? (isZh ? `/${slug}/` : `/zh/${slug}/`) : homeHref;
+const canonical = url ? url.replace(/\/$/, '') + pageHref : pageHref;
+
+// Fix lang alternate for legal-like pages
+if (site.lang && slug) {
+  site.lang = {
+    ...site.lang,
+    current: locale,
+    options: [
+      { locale: 'en', label: 'English', href: `/${slug}/` },
+      { locale: 'zh', label: '中文', href: `/zh/${slug}/` },
+    ],
+    alternate: {
+      locale: isZh ? 'en' : 'zh',
+      label: isZh ? 'English' : '中文',
+      href: altHref,
+    },
+  };
+}
+
+const siteJson = JSON.stringify(site).replace(/</g, '\\u003c');
+const lang = isZh ? 'zh-CN' : 'en';
+const skipText = ui.skipToContent || 'Skip to content';
+const backToTopLabel = ui.backToTop || 'Back to top';
+const navAria = ui.navAria || 'Primary';
+const palette = site.theme?.palette || 'slate';
+const style = site.theme?.style || 'soft';
+---
+<!DOCTYPE html>
+<html lang={lang} data-palette={palette} data-style={style}>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https:; media-src 'self' https:; font-src 'self' https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' 'unsafe-inline' https:; connect-src 'self' https:; frame-src 'self' https:; form-action 'self' https:; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="color-scheme" content="light dark" />
+  <title>{pageTitle}</title>
+  <meta name="description" content={desc} />
+  {noindex && <meta name="robots" content="noindex" />}
+  <link rel="canonical" href={canonical} />
+  {slug && <link rel="alternate" hreflang="en" href={`/${slug}/`} />}
+  {slug && <link rel="alternate" hreflang="zh-CN" href={`/zh/${slug}/`} />}
+  {slug && <link rel="alternate" hreflang="x-default" href={`/${slug}/`} />}
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/img/icon-192.svg" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0f172a" />
+  <script is:inline>
+    (function () {
+      var el = document.documentElement;
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        el.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+        var p = localStorage.getItem("palette");
+        if (["slate","forest","sunset","violet","rose","ocean","mono"].indexOf(p) > -1) el.setAttribute("data-palette", p);
+        var s = localStorage.getItem("style");
+        if (["soft","flat"].indexOf(s) > -1) el.setAttribute("data-style", s);
+      } catch (e) { }
+    })();
+  </script>
+</head>
+
+<body data-page="legal">
+  <a class="skip-link" href="#content">{skipText}</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <header id="navbar" class="navbar" aria-label={navAria}></header>
+  <main id="content" class="legal-page">
+    <div class="container legal-page__inner">
+      <slot />
+    </div>
+  </main>
+  <footer id="site-footer" class="footer"></footer>
+  <button id="back-to-top" class="back-to-top" type="button" aria-label={backToTopLabel} hidden></button>
+
+  <script is:inline set:html={`window.SITE = ${siteJson};`}></script>
+  <script>
+    import "../scripts/legal";
+  </script>
+</body>
+</html>

@@ -8,9 +8,9 @@
     "locationEn": "Changzhou, Jiangsu, China",
     "github": "https://github.com/rx-ted",
     "avatar": "https://picx.19981204.xyz/rest/z2Oyink.jpeg",
-    "url": "https://about.19981204.xyz/",
+    "url": "https://19981204.xyz/",
     "ogImage": "/assets/img/og-image.png",
-    "cvFile": "/assets/cv.pdf",
+    "cvFile": "/assets/软件工程师+高敬义.pdf",
     "pronouns": "他/him",
     "pronounsEn": "he/him",
     "languages": "中文、英语",
@@ -20,6 +20,11 @@
         "icon": "github",
         "label": "GitHub",
         "url": "https://github.com/rx-ted"
+      },
+      {
+        "icon": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/rx-ted"
       }
     ],
     "repo": {
@@ -61,20 +66,28 @@
         "eyebrow": "你好，我是",
         "name": "高敬义",
         "nameHighlight": "高敬义",
-        "tagline": "软件工程师 / 后端开发工程师。具备后端服务开发、数据采集处理、系统性能优化及 Cloudflare 无服务器应用开发经验，能够独立负责模块与项目落地。",
+        "role": "Software Engineer",
+        "focus": "Backend · Cloud · Full-stack",
+        "tagline": "专注后端开发、云原生应用与全栈工程实践，通过独立项目和开源实践持续探索现代软件技术。",
+        "photo": "https://picx.19981204.xyz/rest/z2Oyink.jpeg",
+        "photoAlt": "高敬义的头像",
         "typewriter": false,
         "primaryCta": {
           "label": "查看项目",
           "href": "#projects"
         },
         "secondaryCta": {
-          "label": "关于我",
-          "href": "#about"
+          "label": "下载简历",
+          "href": "/assets/软件工程师+高敬义.pdf"
+        },
+        "tertiaryCta": {
+          "label": "联系我",
+          "href": "#contact"
         },
         "cv": {
           "show": true,
           "label": "下载简历",
-          "file": "/assets/cv.pdf"
+          "file": "/assets/软件工程师+高敬义.pdf"
         },
         "glanceTitle": "快速了解",
         "glance": [
@@ -86,43 +99,33 @@
           },
           {
             "icon": "briefcase",
-            "label": "求职意向",
-            "value": "软件工程师 / 后端开发",
-            "href": "#about"
-          },
-          {
-            "icon": "wrench",
-            "label": "方向",
+            "label": "当前方向",
             "value": "后端 / 云原生 / 全栈",
             "href": "#skills"
           },
           {
             "icon": "folder",
-            "label": "项目",
-            "value": "个人与开源项目",
+            "label": "精选项目",
+            "value": "PicX / Blog / Portfolio",
             "href": "#projects"
+          },
+          {
+            "icon": "mail",
+            "label": "联系方式",
+            "value": "gjy.18sui@gmail.com",
+            "href": "#contact"
           }
         ]
       },
       "sections": [
         {
+          "id": "projects",
+          "nav": "项目",
+          "show": true
+        },
+        {
           "id": "about",
           "nav": "关于",
-          "show": true
-        },
-        {
-          "id": "now",
-          "nav": "近况",
-          "show": true
-        },
-        {
-          "id": "stats",
-          "nav": "亮点",
-          "show": false
-        },
-        {
-          "id": "experience",
-          "nav": "经历",
           "show": true
         },
         {
@@ -136,14 +139,9 @@
           "show": true
         },
         {
-          "id": "projects",
-          "nav": "项目",
+          "id": "experience",
+          "nav": "经历",
           "show": true
-        },
-        {
-          "id": "gallery",
-          "nav": "相册",
-          "show": false
         },
         {
           "id": "writing",
@@ -151,14 +149,29 @@
           "show": true
         },
         {
-          "id": "testimonials",
-          "nav": "推荐",
-          "show": false
-        },
-        {
           "id": "contact",
           "nav": "联系",
           "show": true
+        },
+        {
+          "id": "now",
+          "nav": "近况",
+          "show": false
+        },
+        {
+          "id": "stats",
+          "nav": "亮点",
+          "show": false
+        },
+        {
+          "id": "gallery",
+          "nav": "相册",
+          "show": false
+        },
+        {
+          "id": "testimonials",
+          "nav": "推荐",
+          "show": false
         }
       ],
       "about": {
@@ -289,63 +302,50 @@
         "groups": [
           {
             "name": "编程语言",
-            "items": [
-              "C/C++",
-              "TypeScript",
-              "Python",
-              "Java",
-              "JavaScript"
-            ]
+            "items": ["TypeScript", "JavaScript", "Python", "Java", "C/C++"]
           },
           {
-            "name": "后端开发",
+            "name": "后端与框架",
             "items": [
               "Node.js",
               "Spring Boot",
               "RESTful API",
               "MyBatis-Plus",
               "Spring Security",
-              "JWT",
-              "Swagger"
+              "JWT"
             ]
           },
           {
-            "name": "数据与中间件",
+            "name": "前端与框架",
+            "items": ["React", "Next.js", "Astro", "Tailwind CSS"]
+          },
+          {
+            "name": "数据库与存储",
             "items": [
               "MySQL",
               "Redis",
+              "Cloudflare D1",
+              "Cloudflare R2",
+              "Cloudflare KV"
+            ]
+          },
+          {
+            "name": "云与 DevOps",
+            "items": ["Cloudflare Workers", "Cloudflare Pages", "AWS S3", "Git"]
+          },
+          {
+            "name": "测试与工程",
+            "items": ["Jest", "Vitest", "设计模式", "文档编写", "问题排查"]
+          }
+        ],
+        "moreLabel": "更多技术",
+        "moreGroups": [
+          {
+            "name": "工具与其他",
+            "items": [
+              "Swagger",
               "RabbitMQ",
-              "OpenSearch"
-            ]
-          },
-          {
-            "name": "Web 与云原生",
-            "items": [
-              "Next.js",
-              "React",
-              "Astro",
-              "Tailwind CSS",
-              "Cloudflare Workers",
-              "D1",
-              "R2",
-              "KV",
-              "Pages"
-            ]
-          },
-          {
-            "name": "工程能力",
-            "items": [
-              "软件开发流程",
-              "设计模式",
-              "Jest/Vitest",
-              "文档编写",
-              "问题排查"
-            ]
-          },
-          {
-            "name": "其他",
-            "items": [
-              "AWS S3",
+              "OpenSearch",
               "Axios",
               "Cheerio",
               "ProtoBuf"
@@ -355,19 +355,14 @@
       },
       "projects": {
         "filters": true,
-        "intro": "项目经历",
+        "intro": "精选项目",
         "items": [
           {
             "featured": true,
             "title": "PicX — 图片资源管理平台",
             "description": "基于 Cloudflare 无服务器架构的图片资源管理平台，实现图片上传、对象存储及图片处理，并集成 Google/GitHub OAuth 登录。",
             "image": "https://picx.19981204.xyz/rest/2026/11/9FgM8nk.png",
-            "tags": [
-              "TypeScript",
-              "Cloudflare Workers",
-              "R2",
-              "OAuth"
-            ],
+            "tags": ["TypeScript", "Cloudflare Workers", "R2", "OAuth"],
             "links": [
               {
                 "type": "demo",
@@ -381,14 +376,7 @@
             "title": "Blog — 开源个人博客与知识管理系统",
             "description": "面向个人写作与知识沉淀的开源博客系统，支持 Markdown 管理、双编辑模式、AI 写作辅助、主题与发布管理，部署于 Cloudflare 无服务器体系。",
             "image": "https://picx.19981204.xyz/rest/2026/11/DUSM8nk.png",
-            "tags": [
-              "Next.js",
-              "TypeScript",
-              "Cloudflare",
-              "D1",
-              "R2",
-              "KV"
-            ],
+            "tags": ["Next.js", "TypeScript", "Cloudflare", "D1", "R2", "KV"],
             "links": [
               {
                 "type": "demo",
@@ -406,17 +394,13 @@
             "featured": true,
             "title": "Portfolio — 个人作品集网站",
             "description": "参考开源 Portfolio Starter Kit，将基于 HTML/CSS/JavaScript 的个人主页重构为 Astro + TypeScript 项目，部署于 Cloudflare Pages。",
-            "image": "https://picx.19981204.xyz/rest/2026/11/ozcr8nk.png",
-            "tags": [
-              "Astro",
-              "TypeScript",
-              "Cloudflare Pages"
-            ],
+            "image": "/assets/img/portfolio.png",
+            "tags": ["Astro", "TypeScript", "Cloudflare Pages"],
             "links": [
               {
                 "type": "demo",
                 "label": "访问网站",
-                "url": "https://about.19981204.xyz"
+                "url": "https://19981204.xyz"
               }
             ]
           },
@@ -425,27 +409,7 @@
             "title": "美国政府产品召回数据采集与处理系统（Recall Crawler）",
             "description": "独立设计并开发的数据采集与处理系统，支持全量与每日增量抓取、任务调度、失败重试与测试保障，实现 3–4 万条数据采集及每日 10–20 条持续更新。",
             "image": "https://picx.19981204.xyz/rest/M5gn8nk.png",
-            "tags": [
-              "Node.js",
-              "TypeScript",
-              "MySQL",
-              "AWS S3",
-              "Jest"
-            ],
-            "links": []
-          },
-          {
-            "featured": false,
-            "title": "博客系统后端开发（Java）",
-            "description": "基于 Spring Boot 等技术栈快速搭建的博客后端，涵盖认证、文章管理、评论、搜索、缓存优化、异步消息处理与权限控制。",
-            "image": "https://picx.19981204.xyz/rest/n65O8nk.png",
-            "tags": [
-              "Java",
-              "Spring Boot",
-              "MySQL",
-              "Redis",
-              "RabbitMQ"
-            ],
+            "tags": ["Node.js", "TypeScript", "MySQL", "AWS S3", "Jest"],
             "links": []
           },
           {
@@ -453,30 +417,19 @@
             "title": "系统性能优化与用户体验提升（内部项目）",
             "description": "参与公司内部系统性能优化：C++ 优化图结构与算法提升响应约 10%+；Python 优化查询与缓存降低 10PB+ 数据访问延迟数百毫秒；TypeScript 优化交互并完善文档缩短新用户上手时间约 20%。",
             "image": "https://picx.19981204.xyz/rest/LrrO8nk.png",
-            "tags": [
-              "C++",
-              "Python",
-              "TypeScript",
-              "ProtoBuf"
-            ],
+            "tags": ["C++", "Python", "TypeScript", "ProtoBuf"],
             "links": []
           }
         ]
       },
       "writing": {
-        "intro": "写作与链接",
+        "intro": "写作",
         "items": [
           {
-            "title": "个人博客",
-            "date": "2026-01-01",
-            "blurb": "记录技术实践、项目经验与学习笔记。",
-            "url": "https://blog.19981204.xyz"
-          },
-          {
-            "title": "GitHub",
-            "date": "2026-01-01",
-            "blurb": "开源项目与代码仓库。",
-            "url": "https://github.com/rx-ted"
+            "title": "基于hexo框架借助github开发博客网站",
+            "date": "2026-11-18",
+            "blurb": "本文以hexo框架为基础，借助github pages的特点开发网站--博客首先感谢github、hexo和fluid的帮助。Fluid 是基于 Hexo 的一款 Material Design 风格的主题，由 Fluid-dev负责开发与维护。",
+            "url": "https://blog.19981204.xyz/2026-11-18-tpmhpb"
           }
         ]
       },
@@ -572,23 +525,31 @@
       "hero": {
         "statusText": "Open to full-time / remote opportunities",
         "statusOpen": true,
-        "eyebrow": "Hi, my name is",
+        "eyebrow": "Hello, I'm",
         "name": "Ben Gao",
         "nameHighlight": "Ben Gao",
-        "tagline": "Software Engineer / Backend Developer with experience in backend services, data collection and processing, performance optimization, and Cloudflare serverless applications.",
+        "role": "Software Engineer",
+        "focus": "Backend · Cloud · Full-stack",
+        "tagline": "Building reliable software, cloud-native applications, and open-source projects through practical engineering and continuous exploration.",
+        "photo": "https://picx.19981204.xyz/rest/z2Oyink.jpeg",
+        "photoAlt": "Portrait of Ben Gao",
         "typewriter": false,
         "primaryCta": {
-          "label": "View projects",
+          "label": "Explore Projects",
           "href": "#projects"
         },
         "secondaryCta": {
-          "label": "About me",
-          "href": "#about"
+          "label": "Download Resume",
+          "href": "/assets/软件工程师+高敬义.pdf"
+        },
+        "tertiaryCta": {
+          "label": "Contact Me",
+          "href": "#contact"
         },
         "cv": {
           "show": true,
-          "label": "Download CV",
-          "file": "/assets/cv.pdf"
+          "label": "Download Resume",
+          "file": "/assets/软件工程师+高敬义.pdf"
         },
         "glanceTitle": "At a glance",
         "glance": [
@@ -600,43 +561,33 @@
           },
           {
             "icon": "briefcase",
-            "label": "Target role",
-            "value": "Software / Backend Engineer",
-            "href": "#about"
-          },
-          {
-            "icon": "wrench",
-            "label": "Focus",
+            "label": "Current focus",
             "value": "Backend / Cloud / Full-stack",
             "href": "#skills"
           },
           {
             "icon": "folder",
-            "label": "Projects",
-            "value": "Personal & open-source work",
+            "label": "Selected projects",
+            "value": "PicX / Blog / Portfolio",
             "href": "#projects"
+          },
+          {
+            "icon": "mail",
+            "label": "Contact",
+            "value": "gjy.18sui@gmail.com",
+            "href": "#contact"
           }
         ]
       },
       "sections": [
         {
+          "id": "projects",
+          "nav": "Projects",
+          "show": true
+        },
+        {
           "id": "about",
           "nav": "About",
-          "show": true
-        },
-        {
-          "id": "now",
-          "nav": "Now",
-          "show": true
-        },
-        {
-          "id": "stats",
-          "nav": "Highlights",
-          "show": false
-        },
-        {
-          "id": "experience",
-          "nav": "Experience",
           "show": true
         },
         {
@@ -650,14 +601,9 @@
           "show": true
         },
         {
-          "id": "projects",
-          "nav": "Projects",
+          "id": "experience",
+          "nav": "Experience",
           "show": true
-        },
-        {
-          "id": "gallery",
-          "nav": "Gallery",
-          "show": false
         },
         {
           "id": "writing",
@@ -665,14 +611,29 @@
           "show": true
         },
         {
-          "id": "testimonials",
-          "nav": "References",
-          "show": false
-        },
-        {
           "id": "contact",
           "nav": "Contact",
           "show": true
+        },
+        {
+          "id": "now",
+          "nav": "Now",
+          "show": false
+        },
+        {
+          "id": "stats",
+          "nav": "Highlights",
+          "show": false
+        },
+        {
+          "id": "gallery",
+          "nav": "Gallery",
+          "show": false
+        },
+        {
+          "id": "testimonials",
+          "nav": "References",
+          "show": false
         }
       ],
       "about": {
@@ -799,67 +760,60 @@
         ]
       },
       "skills": {
-        "intro": "Skills",
+        "intro": "Technical skills",
         "groups": [
           {
             "name": "Programming Languages",
-            "items": [
-              "C/C++",
-              "TypeScript",
-              "Python",
-              "Java",
-              "JavaScript"
-            ]
+            "items": ["TypeScript", "JavaScript", "Python", "Java", "C/C++"]
           },
           {
-            "name": "Backend",
+            "name": "Backend & Frameworks",
             "items": [
               "Node.js",
               "Spring Boot",
               "RESTful APIs",
               "MyBatis-Plus",
               "Spring Security",
-              "JWT",
-              "Swagger"
+              "JWT"
             ]
           },
           {
-            "name": "Data & Middleware",
+            "name": "Frontend & Frameworks",
+            "items": ["React", "Next.js", "Astro", "Tailwind CSS"]
+          },
+          {
+            "name": "Database & Storage",
             "items": [
               "MySQL",
               "Redis",
-              "RabbitMQ",
-              "OpenSearch"
+              "Cloudflare D1",
+              "Cloudflare R2",
+              "Cloudflare KV"
             ]
           },
           {
-            "name": "Web & Cloud",
-            "items": [
-              "Next.js",
-              "React",
-              "Astro",
-              "Tailwind CSS",
-              "Cloudflare Workers",
-              "D1",
-              "R2",
-              "KV",
-              "Pages"
-            ]
+            "name": "Cloud & DevOps",
+            "items": ["Cloudflare Workers", "Cloudflare Pages", "AWS S3", "Git"]
           },
           {
-            "name": "Engineering",
+            "name": "Testing & Engineering",
             "items": [
-              "SDLC",
-              "Design patterns",
-              "Jest/Vitest",
+              "Jest",
+              "Vitest",
+              "Design Patterns",
               "Documentation",
               "Troubleshooting"
             ]
-          },
+          }
+        ],
+        "moreLabel": "More Technologies",
+        "moreGroups": [
           {
-            "name": "Other",
+            "name": "Tools & Other",
             "items": [
-              "AWS S3",
+              "Swagger",
+              "RabbitMQ",
+              "OpenSearch",
               "Axios",
               "Cheerio",
               "ProtoBuf"
@@ -869,19 +823,14 @@
       },
       "projects": {
         "filters": true,
-        "intro": "Projects",
+        "intro": "Selected projects",
         "items": [
           {
             "featured": true,
             "title": "PicX — Image Asset Management Platform",
             "description": "A serverless image management platform on Cloudflare with upload/storage/processing and Google/GitHub OAuth login.",
             "image": "https://picx.19981204.xyz/rest/2026/11/9FgM8nk.png",
-            "tags": [
-              "TypeScript",
-              "Cloudflare Workers",
-              "R2",
-              "OAuth"
-            ],
+            "tags": ["TypeScript", "Cloudflare Workers", "R2", "OAuth"],
             "links": [
               {
                 "type": "demo",
@@ -895,14 +844,7 @@
             "title": "Blog — Open-source Blog & Knowledge System",
             "description": "An open-source blog/knowledge system with Markdown management, dual editing modes, AI writing assistance, and publishing on Cloudflare serverless stack.",
             "image": "https://picx.19981204.xyz/rest/2026/11/DUSM8nk.png",
-            "tags": [
-              "Next.js",
-              "TypeScript",
-              "Cloudflare",
-              "D1",
-              "R2",
-              "KV"
-            ],
+            "tags": ["Next.js", "TypeScript", "Cloudflare", "D1", "R2", "KV"],
             "links": [
               {
                 "type": "demo",
@@ -920,17 +862,13 @@
             "featured": true,
             "title": "Portfolio — Personal Website",
             "description": "Personal portfolio rebuilt from HTML/CSS/JS into an Astro + TypeScript project, deployed on Cloudflare Pages.",
-            "image": "https://picx.19981204.xyz/rest/2026/11/ozcr8nk.png",
-            "tags": [
-              "Astro",
-              "TypeScript",
-              "Cloudflare Pages"
-            ],
+            "image": "/assets/img/portfolio.png",
+            "tags": ["Astro", "TypeScript", "Cloudflare Pages"],
             "links": [
               {
                 "type": "demo",
                 "label": "Visit site",
-                "url": "https://about.19981204.xyz"
+                "url": "https://19981204.xyz"
               }
             ]
           },
@@ -939,27 +877,7 @@
             "title": "U.S. Government Recall Data Crawler & Processing System",
             "description": "Independently designed data collection/processing system with full and daily incremental crawling, scheduling, retries, and tests; collected ~30k–40k records with 10–20 daily updates.",
             "image": "https://picx.19981204.xyz/rest/M5gn8nk.png",
-            "tags": [
-              "Node.js",
-              "TypeScript",
-              "MySQL",
-              "AWS S3",
-              "Jest"
-            ],
-            "links": []
-          },
-          {
-            "featured": false,
-            "title": "Blog Backend (Java)",
-            "description": "Spring Boot-based backend with auth, article/comment management, search, caching, async messaging, and access control.",
-            "image": "/assets/img/project-2.svg",
-            "tags": [
-              "Java",
-              "Spring Boot",
-              "MySQL",
-              "Redis",
-              "RabbitMQ"
-            ],
+            "tags": ["Node.js", "TypeScript", "MySQL", "AWS S3", "Jest"],
             "links": []
           },
           {
@@ -967,30 +885,19 @@
             "title": "System Performance Optimization (Internal Project)",
             "description": "Optimized internal systems: C++ graph/algorithm improvements (~10%+ response gain), Python query/cache tuning (hundreds of ms lower latency on 10PB+ data access), and TypeScript UX/docs improvements (~20% faster onboarding).",
             "image": "https://picx.19981204.xyz/rest/LrrO8nk.png",
-            "tags": [
-              "C++",
-              "Python",
-              "TypeScript",
-              "ProtoBuf"
-            ],
+            "tags": ["C++", "Python", "TypeScript", "ProtoBuf"],
             "links": []
           }
         ]
       },
       "writing": {
-        "intro": "Writing & links",
+        "intro": "Writing",
         "items": [
           {
-            "title": "Personal Blog",
+            "title": "Markdown Syntax Reference",
             "date": "2026-01-01",
-            "blurb": "Technical practice, project experience, and learning notes.",
-            "url": "https://blog.19981204.xyz"
-          },
-          {
-            "title": "GitHub",
-            "date": "2026-01-01",
-            "blurb": "Open-source projects and repositories.",
-            "url": "https://github.com/rx-ted"
+            "blurb": "Quickly master Markdown syntax—including headings, text styling, lists, blockquotes, links, and code blocks—to help you efficiently create clear, readable documents.",
+            "url": "https://blog.19981204.xyz/markdown-syntax-reference"
           }
         ]
       },

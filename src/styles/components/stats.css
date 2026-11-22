@@ -1,0 +1,45 @@
+/* =====================================================================
+   15b. STATS  ("by the numbers")
+   ===================================================================== */
+.stats__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.1rem;
+}
+
+.stat {
+  text-align: center;
+  padding: 1.4rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.stat__value {
+  font-size: clamp(2rem, 1rem + 3vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--link);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.stat__label {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Custom "embed" sections (a map / video / tool you paste into config) */
+.embed {
+  display: grid;
+  gap: 1rem;
+}
+
+.embed iframe {
+  width: 100%;
+  border: 0;
+  border-radius: var(--radius-sm);
+  min-height: 320px;
+}

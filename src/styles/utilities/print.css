@@ -1,0 +1,156 @@
+/* =====================================================================
+   23. PRINT / RESUME STYLES  (merge page sections into one PDF-ready flow)
+   ---------------------------------------------------------------------
+   Hides navigation/interactive chrome and linearizes content for
+   printing or "Save as PDF" (window.print()).
+   ===================================================================== */
+@media print {
+  @page {
+    margin: 12mm;
+  }
+
+  :root {
+    --bg: #fff;
+    --card: #fff;
+    --text: #000;
+    --muted: #333;
+    --border: #bbb;
+    color-scheme: light;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 11pt;
+    line-height: 1.45;
+  }
+
+  /* Hide non-content/interactive UI */
+  .navbar,
+  .dot-rail,
+  .back-to-top,
+  .scroll-hint,
+  .skip-link,
+  .guide,
+  .scroll-progress,
+  .settings-wrap,
+  .hero__cta,
+  .nav-toggle,
+  .contact-form,
+  .footer__credit,
+  .cmdk,
+  .cmdk-open,
+  .toast,
+  .projects__filters,
+  .lightbox,
+  [data-copy-email] {
+    display: none !important;
+  }
+
+  /* Show all sections/content in one continuous flow */
+  main,
+  #content,
+  .container {
+    width: auto !important;
+    max-width: none !important;
+  }
+
+  .project[hidden] {
+    display: flex !important;
+  }
+
+  /* print every project, ignore active filter */
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+
+  .hero {
+    padding-block: 0.5rem 0.75rem;
+    background: none !important;
+  }
+
+  .hero__grid,
+  .about__grid {
+    grid-template-columns: 1fr !important;
+    gap: 0.75rem;
+  }
+
+  .glance {
+    max-width: none;
+  }
+
+  .section {
+    padding-block: 0.7rem;
+    border-top: 1px solid #ccc;
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  .section__head {
+    margin-bottom: 0.5rem;
+  }
+
+  /* Keep individual blocks/cards intact where possible */
+  .timeline__item,
+  .project,
+  .now__item,
+  .skills__group,
+  .quote,
+  .post,
+  .glance,
+  .contact__card,
+  .stat,
+  .gallery__item,
+  .about__photo {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .project,
+  .now__item,
+  .skills__group,
+  .quote,
+  .post,
+  .glance,
+  .contact__card,
+  .stat {
+    box-shadow: none !important;
+    border: 1px solid #ccc;
+  }
+
+  .gallery__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+
+  .gallery__item img {
+    max-height: 160px;
+    object-fit: cover;
+  }
+
+  a {
+    color: #000;
+    text-decoration: underline;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    color: #555;
+    word-break: break-all;
+  }
+
+  a[href^="#"]::after,
+  a[href^="mailto:"]::after,
+  .navbar__brand::after {
+    content: "";
+  }
+
+  .project:hover,
+  .post:hover {
+    transform: none !important;
+  }
+}

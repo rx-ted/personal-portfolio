@@ -1,5 +1,6 @@
 ---
 import type { Locale } from '../site';
+import '../styles/index.css';
 
 interface Props {
   locale: Locale;
@@ -20,7 +21,7 @@ const jsonLd = {
   name: site.hero?.name || site.nav?.brand || '',
   url: url || undefined,
   sameAs: (site.social || [])
-    .filter((x: any) => x && x.url && /^https?:\/\//i.test(x.url))
+    .filter((x: any) => x?.url && /^https?:\/\//i.test(x.url))
     .map((x: any) => x.url),
 };
 const siteJson = JSON.stringify(site).replace(/</g, '\\u003c');
@@ -82,7 +83,6 @@ const style = site.theme?.style || 'soft';
     })();
   </script>
 
-  <link rel="stylesheet" href="/css/styles.css" />
 </head>
 
 <body>

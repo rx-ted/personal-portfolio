@@ -1,5 +1,5 @@
 import resumeData from '../data/resume.json';
-import { resolveTags } from './tag-links';
+import { resolveTag, resolveTags } from './tag-links';
 
 export type Locale = 'en' | 'zh';
 
@@ -21,7 +21,9 @@ export function getSiteData(locale: Locale) {
     { icon: 'mail', label: 'Email', url: `mailto:${p.email}` },
   ];
 
-  const repoLabel = isZh ? (p.repo?.labelZh || p.repo?.label || '') : (p.repo?.label || '');
+  const repoLabel = isZh
+    ? p.repo?.labelZh || p.repo?.label || ''
+    : p.repo?.label || '';
   const currentHref = isZh ? '/zh/' : '/';
   const otherHref = isZh ? '/' : '/zh/';
 
@@ -65,7 +67,38 @@ export function getSiteData(locale: Locale) {
     stats: l.stats || { intro: '', items: [] },
     experience: l.experience || { intro: '', items: [] },
     education: l.education || { intro: '', items: [] },
-    skills: l.skills || { intro: '', groups: [] },
+    skills: (() => {
+      const s = l.skills || { intro: '', groups: [], moreGroups: [] };
+      const mapItems = (items: any[]) =>
+        (items || []).map((it: any) => {
+          const label =
+            typeof it === 'object' && it
+              ? String(it.name || it.label || '')
+              : String(it || '');
+          const resolved = resolveTag(label);
+          return {
+            name: label,
+            icon:
+              typeof it === 'object' && it && it.icon
+                ? String(it.icon)
+                : resolved.icon || '',
+            url:
+              typeof it === 'object' && it && it.url
+                ? String(it.url)
+                : resolved.url || '',
+          };
+        });
+      const mapGroups = (groups: any[]) =>
+        (groups || []).map((g: any) => ({
+          ...g,
+          items: mapItems(g.items || []),
+        }));
+      return {
+        ...s,
+        groups: mapGroups(s.groups || []),
+        moreGroups: mapGroups(s.moreGroups || []),
+      };
+    })(),
     projects: (() => {
       const p = l.projects || { filters: true, intro: '', items: [] };
       return {
@@ -97,7 +130,11 @@ export function getSiteData(locale: Locale) {
         { locale: 'en', label: 'English', href: isZh ? '/' : currentHref },
         { locale: 'zh', label: '中文', href: isZh ? currentHref : '/zh/' },
       ],
-      alternate: { locale: isZh ? 'en' : 'zh', label: isZh ? 'English' : '中文', href: otherHref },
+      alternate: {
+        locale: isZh ? 'en' : 'zh',
+        label: isZh ? 'English' : '中文',
+        href: otherHref,
+      },
     },
     settingsPanel: { show: true },
     ui: l.ui || {},

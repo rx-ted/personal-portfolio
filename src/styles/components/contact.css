@@ -1,0 +1,68 @@
+/* =====================================================================
+   18. CONTACT
+   ===================================================================== */
+.contact__card {
+  text-align: center;
+  padding: clamp(2rem, 5vw, 3.5rem);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact__heading {
+  font-size: clamp(1.5rem, 1rem + 2vw, 2rem);
+  font-weight: 800;
+}
+
+.contact__text {
+  color: var(--muted);
+  margin: 0.8rem auto 1.6rem;
+  max-width: 46ch;
+}
+
+.contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  justify-content: center;
+}
+
+.contact__social {
+  display: flex;
+  gap: 0.4rem;
+  justify-content: center;
+  margin-top: 1.6rem;
+}
+
+.contact-form {
+  margin-top: 2rem;
+  display: grid;
+  gap: 0.9rem;
+  text-align: left;
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+.contact-form label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  font: inherit;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}

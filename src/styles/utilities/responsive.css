@@ -1,0 +1,70 @@
+/* =====================================================================
+   22. RESPONSIVE  (phones & tablets)
+   ===================================================================== */
+@media (max-width: 880px) {
+  .hero__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .glance {
+    max-width: 420px;
+  }
+
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__photo {
+    max-width: 240px;
+  }
+}
+
+/* On phones the "⌘K" hint would crowd the navbar — show just the icon. */
+@media (max-width: 620px) {
+  .cmdk-open__hint {
+    display: none;
+  }
+
+  .cmdk-open {
+    padding: 0;
+    width: 2.4rem;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 960px) {
+  /* Mobile navbar: hide inline links, show hamburger + slide-down menu.
+     (Breakpoint is generous so many section links never look cramped.) */
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .navbar__links {
+    position: absolute;
+    top: 4rem;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.15rem;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    padding: 0.6rem var(--gutter) 1rem;
+    box-shadow: var(--shadow-md);
+    display: none;
+  }
+
+  .navbar__links.is-open {
+    display: flex;
+  }
+
+  .navbar__link {
+    padding: 0.7rem 0.6rem;
+    font-size: 1rem;
+  }
+
+  .timeline__dates {
+    margin-left: 0;
+    width: 100%;
+  }
+}
