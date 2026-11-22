@@ -359,20 +359,6 @@
         "items": [
           {
             "featured": true,
-            "title": "PicX — 图片资源管理平台",
-            "description": "基于 Cloudflare 无服务器架构的图片资源管理平台，实现图片上传、对象存储及图片处理，并集成 Google/GitHub OAuth 登录。",
-            "image": "https://picx.19981204.xyz/rest/2026/11/9FgM8nk.png",
-            "tags": ["TypeScript", "Cloudflare Workers", "R2", "OAuth"],
-            "links": [
-              {
-                "type": "demo",
-                "label": "访问项目",
-                "url": "https://picx.19981204.xyz"
-              }
-            ]
-          },
-          {
-            "featured": true,
             "title": "Blog — 开源个人博客与知识管理系统",
             "description": "面向个人写作与知识沉淀的开源博客系统，支持 Markdown 管理、双编辑模式、AI 写作辅助、主题与发布管理，部署于 Cloudflare 无服务器体系。",
             "image": "https://picx.19981204.xyz/rest/2026/11/DUSM8nk.png",
@@ -392,6 +378,21 @@
           },
           {
             "featured": true,
+            "title": "PicX — 图片资源管理平台",
+            "description": "基于 Cloudflare 无服务器架构的图片资源管理平台，实现图片上传、对象存储及图片处理，并集成 Google/GitHub OAuth 登录。",
+            "image": "https://picx.19981204.xyz/rest/2026/11/9FgM8nk.png",
+            "tags": ["TypeScript", "Cloudflare Workers", "R2", "OAuth"],
+            "links": [
+              {
+                "type": "demo",
+                "label": "访问项目",
+                "url": "https://picx.19981204.xyz"
+              }
+            ]
+          },
+
+          {
+            "featured": true,
             "title": "Portfolio — 个人作品集网站",
             "description": "参考开源 Portfolio Starter Kit，将基于 HTML/CSS/JavaScript 的个人主页重构为 Astro + TypeScript 项目，部署于 Cloudflare Pages。",
             "image": "/assets/img/portfolio.png",
@@ -401,6 +402,27 @@
                 "type": "demo",
                 "label": "访问网站",
                 "url": "https://19981204.xyz"
+              }
+            ]
+          },
+          {
+            "featured": true,
+            "title": "简历编辑器",
+            "description": "一个开源、免费的在线简历编辑器，帮助你快速创建、编辑和设计专业简历。提供丰富的岗位示例、可视化编辑、实时预览和个性化排版，支持 PDF、DOCX 和 JSON 等格式导出。无需注册账号，数据本地存储，让简历制作更简单、灵活且自主。",
+            "image": "https://picx.19981204.xyz/rest/2026/11/XVgaQnk.png",
+            "tags": [
+              "Next.js",
+              "React",
+              "Tailwind",
+              "TypeScript",
+              "Cloudflare Pages",
+              "JSON Resume v1.0.0"
+            ],
+            "links": [
+              {
+                "type": "demo",
+                "label": "Visit site",
+                "url": "https://cv.19981204.xyz"
               }
             ]
           },
@@ -827,20 +849,6 @@
         "items": [
           {
             "featured": true,
-            "title": "PicX — Image Asset Management Platform",
-            "description": "A serverless image management platform on Cloudflare with upload/storage/processing and Google/GitHub OAuth login.",
-            "image": "https://picx.19981204.xyz/rest/2026/11/9FgM8nk.png",
-            "tags": ["TypeScript", "Cloudflare Workers", "R2", "OAuth"],
-            "links": [
-              {
-                "type": "demo",
-                "label": "Visit",
-                "url": "https://picx.19981204.xyz"
-              }
-            ]
-          },
-          {
-            "featured": true,
             "title": "Blog — Open-source Blog & Knowledge System",
             "description": "An open-source blog/knowledge system with Markdown management, dual editing modes, AI writing assistance, and publishing on Cloudflare serverless stack.",
             "image": "https://picx.19981204.xyz/rest/2026/11/DUSM8nk.png",
@@ -860,6 +868,20 @@
           },
           {
             "featured": true,
+            "title": "PicX — Image Asset Management Platform",
+            "description": "A serverless image management platform on Cloudflare with upload/storage/processing and Google/GitHub OAuth login.",
+            "image": "https://picx.19981204.xyz/rest/2026/11/9FgM8nk.png",
+            "tags": ["TypeScript", "Cloudflare Workers", "R2", "OAuth"],
+            "links": [
+              {
+                "type": "demo",
+                "label": "Visit",
+                "url": "https://picx.19981204.xyz"
+              }
+            ]
+          },
+          {
+            "featured": true,
             "title": "Portfolio — Personal Website",
             "description": "Personal portfolio rebuilt from HTML/CSS/JS into an Astro + TypeScript project, deployed on Cloudflare Pages.",
             "image": "/assets/img/portfolio.png",
@@ -869,6 +891,27 @@
                 "type": "demo",
                 "label": "Visit site",
                 "url": "https://19981204.xyz"
+              }
+            ]
+          },
+          {
+            "featured": true,
+            "title": "CV",
+            "description": "An open-source, free online resume builder that helps you create, edit, and design professional resumes with ease. Explore role-specific examples, customize content and layouts, preview changes in real time, and export your resume in PDF, DOCX, or JSON formats. No account required — your data stays under your control with local-first storage.",
+            "image": "https://picx.19981204.xyz/rest/2026/11/XVgaQnk.png",
+            "tags": [
+              "Next.js",
+              "React",
+              "Tailwind",
+              "TypeScript",
+              "Cloudflare Pages",
+              "JSON Resume v1.0.0"
+            ],
+            "links": [
+              {
+                "type": "demo",
+                "label": "Visit site",
+                "url": "https://cv.19981204.xyz"
               }
             ]
           },
