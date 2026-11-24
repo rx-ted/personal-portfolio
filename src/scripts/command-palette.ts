@@ -1,13 +1,6 @@
 import { icon } from './icons';
-import { PALETTES, reduceMotion, root, SITE, STYLES, UI } from './state';
-import {
-  applyPalette,
-  applyStyle,
-  copyText,
-  esc,
-  showToast,
-  smoothScrollTo,
-} from './utils';
+import { reduceMotion, root, SITE, UI } from './state';
+import { copyText, esc, showToast, smoothScrollTo } from './utils';
 
 export function setupCommandPalette() {
   if (SITE.nav && SITE.nav.commandPalette === false) return;
@@ -64,35 +57,7 @@ export function setupCommandPalette() {
       } catch (e) {}
     },
   });
-  (PALETTES as readonly string[]).forEach((p) => {
-    const name = p.charAt(0).toUpperCase() + p.slice(1);
-    actions.push({
-      group: UI.cmdkGroupTheme,
-      label: `${UI.cmdkAccent} · ${name}`,
-      icon: 'palette',
-      keywords: `colour color accent palette ${p}`,
-      run: () => {
-        applyPalette(p);
-        showToast(`${UI.toastAccent} ${name}`);
-      },
-    });
-  });
-  const STYLE_LABELS: Record<string, string> = {
-    soft: UI.cmdkStyleSoft,
-    flat: UI.cmdkStyleFlat,
-  };
-  (STYLES as readonly string[]).forEach((s) => {
-    actions.push({
-      group: UI.cmdkGroupTheme,
-      label: `${UI.cmdkStyle} · ${STYLE_LABELS[s] || s}`,
-      icon: 'palette',
-      keywords: `layout style look view shape flat soft rounded editorial minimal ${s}`,
-      run: () => {
-        applyStyle(s);
-        showToast(`${UI.toastStyle} ${STYLE_LABELS[s] || s}`);
-      },
-    });
-  });
+  // Palette/style controls removed: Muyu theme uses light/dark only.
 
   if (SITE.hero?.cv?.show && SITE.hero.cv.file) {
     actions.push({

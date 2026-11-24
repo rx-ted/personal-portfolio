@@ -1,5 +1,5 @@
 import { icon } from './icons';
-import { PALETTES, reduceMotion, root, SITE, STYLES, UI } from './state';
+import { reduceMotion, root, SITE, UI } from './state';
 
 export function esc(s: any): string {
   return String(s == null ? '' : s).replace(
@@ -53,31 +53,6 @@ export function absUrl(path: any, base: any): string {
 }
 
 export function initThemeAndMeta() {
-  // Palette
-  let savedPalette: string | null = null;
-  try {
-    savedPalette = localStorage.getItem('palette');
-  } catch (e) {}
-  const startPalette =
-    savedPalette && (PALETTES as readonly string[]).indexOf(savedPalette) > -1
-      ? savedPalette
-      : SITE.theme?.palette || 'slate';
-  root.setAttribute('data-palette', startPalette);
-
-  // Style
-  let savedStyle: string | null = null;
-  try {
-    savedStyle = localStorage.getItem('style');
-  } catch (e) {}
-  const themeStyle = SITE.theme?.style;
-  const startStyle =
-    savedStyle && (STYLES as readonly string[]).indexOf(savedStyle) > -1
-      ? savedStyle
-      : themeStyle && (STYLES as readonly string[]).indexOf(themeStyle) > -1
-        ? themeStyle
-        : 'soft';
-  root.setAttribute('data-style', startStyle);
-
   // Default light/dark mode from config (only if visitor hasn't chosen)
   let savedTheme: string | null = null;
   try {
@@ -192,21 +167,7 @@ export function smoothScrollTo(id: string) {
   target.focus({ preventScroll: true });
 }
 
-export function applyPalette(p: string) {
-  if ((PALETTES as readonly string[]).indexOf(p) < 0) return;
-  root.setAttribute('data-palette', p);
-  try {
-    localStorage.setItem('palette', p);
-  } catch (e) {}
-}
-
-export function applyStyle(s: string) {
-  if ((STYLES as readonly string[]).indexOf(s) < 0) return;
-  root.setAttribute('data-style', s);
-  try {
-    localStorage.setItem('style', s);
-  } catch (e) {}
-}
+/* palette/style removed: Muyu theme uses light/dark only */
 
 export function copyText(text: string): Promise<void> {
   if (navigator.clipboard?.writeText) {

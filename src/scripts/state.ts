@@ -4,16 +4,6 @@ export const root = document.documentElement;
 export const reduceMotion = !!window.matchMedia?.(
   '(prefers-reduced-motion: reduce)',
 ).matches;
-export const PALETTES = [
-  'slate',
-  'forest',
-  'sunset',
-  'violet',
-  'rose',
-  'ocean',
-  'mono',
-] as const;
-export const STYLES = ['soft', 'flat'] as const;
 
 export let SITE: SiteConfig = (window as any).SITE || {};
 export let UI: SiteUI = {} as SiteUI;
@@ -81,21 +71,11 @@ export function initState() {
     cmdkGroupLinks: U.cmdkGroupLinks || 'Links',
     cmdkTop: U.cmdkTop || 'Top of page',
     cmdkToggleTheme: U.cmdkToggleTheme || 'Toggle light / dark mode',
-    cmdkAccent: U.cmdkAccent || 'Accent colour',
-    cmdkStyle: U.cmdkStyle || 'Layout style',
-    cmdkStyleSoft: U.cmdkStyleSoft || 'Soft (rounded)',
-    cmdkStyleFlat: U.cmdkStyleFlat || 'Flat (editorial)',
     cmdkCopyEmail: U.cmdkCopyEmail || 'Copy email address',
     cmdkSendEmail: U.cmdkSendEmail || 'Send an email',
     cmdkOpen: U.cmdkOpen || 'Open',
-    toastAccent: U.toastAccent || 'Accent colour:',
-    toastStyle: U.toastStyle || 'Layout style:',
     switchLanguage: U.switchLanguage || 'Switch language',
-    settings: U.settings || 'Settings',
-    settingsPanelAria: U.settingsPanelAria || 'Settings panel',
     close: U.close || 'Close',
-    colourTheme: U.colourTheme || 'Colour theme',
-    layoutStyle: U.layoutStyle || 'Layout style',
     exportPdfPreview: U.exportPdfPreview || 'Export PDF preview',
     downloadPdf: U.downloadPdf || 'Download PDF',
     ...U,

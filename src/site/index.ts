@@ -29,8 +29,6 @@ export function getSiteData(locale: Locale) {
 
   return {
     theme: {
-      palette: p.theme?.palette || 'slate',
-      style: p.theme?.style || 'soft',
       defaultMode: p.theme?.defaultMode || 'auto',
       font: p.theme?.font || 'system',
     },

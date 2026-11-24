@@ -138,21 +138,6 @@
   border-radius: 0;
 }
 
-:root[data-style="flat"] .skills__group,
-:root[data-style="flat"] .skills__more {
-  border-radius: var(--radius-sm);
-  box-shadow: none;
-}
-
-:root[data-style="flat"] .skill-pill {
-  border-radius: var(--radius-sm);
-}
-
-:root[data-style="flat"] .skill-pill:hover {
-  transform: none;
-  box-shadow: none;
-}
-
 @media (max-width: 640px) {
   .skills__group {
     padding: 1rem;

@@ -12,8 +12,8 @@ A bilingual (English / Chinese) personal portfolio/resume site built with **Astr
 
 - **Bilingual routes**: `/` (English) and `/zh/` (Chinese)
 - **JSON-driven content**: resume and site content centralized in `src/data/resume.json`, assembled via `src/site/*` for multiple callers
-- **Theme & appearance**: light/dark mode, accent palettes, and layout style options
-- **Interactive UI**: settings panel, command palette, language switching, and print/PDF-friendly export
+- **Theme & appearance**: Muyu light/dark theme with brand semantic tokens
+- **Interactive UI**: command palette, language switching, and print/PDF-friendly export
 - **Astro + TypeScript**: modular client scripts in `src/scripts/*.ts` with static build output
 
 ## Template

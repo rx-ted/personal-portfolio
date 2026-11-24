@@ -710,19 +710,6 @@
   font-size: 0.85rem;
 }
 
-:root[data-style="flat"] .settings-fab,
-:root[data-style="flat"] .settings-panel,
-:root[data-style="flat"] .settings-swatch,
-:root[data-style="flat"] .settings-segment,
-:root[data-style="flat"] .settings-action {
-  border-radius: 8px;
-}
-
-:root[data-style="flat"] .settings-fab,
-:root[data-style="flat"] .settings-swatch {
-  border-radius: 999px;
-}
-
 @media (max-width: 620px) {
   .settings-wrap {
     right: 0.8rem;

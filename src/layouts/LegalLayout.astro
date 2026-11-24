@@ -46,11 +46,9 @@ const lang = isZh ? 'zh-CN' : 'en';
 const skipText = ui.skipToContent || 'Skip to content';
 const backToTopLabel = ui.backToTop || 'Back to top';
 const navAria = ui.navAria || 'Primary';
-const palette = site.theme?.palette || 'slate';
-const style = site.theme?.style || 'soft';
 ---
 <!DOCTYPE html>
-<html lang={lang} data-palette={palette} data-style={style}>
+<html lang={lang}>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -67,18 +65,15 @@ const style = site.theme?.style || 'soft';
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/assets/img/icon-192.svg" />
   <link rel="manifest" href="/site.webmanifest" />
-  <meta name="theme-color" content="#0f172a" />
+  <meta name="theme-color" content="#f2efe6" />
   <script is:inline>
     (function () {
       var el = document.documentElement;
       try {
         var saved = localStorage.getItem("theme");
         var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-        el.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
-        var p = localStorage.getItem("palette");
-        if (["slate","forest","sunset","violet","rose","ocean","mono"].indexOf(p) > -1) el.setAttribute("data-palette", p);
-        var s = localStorage.getItem("style");
-        if (["soft","flat"].indexOf(s) > -1) el.setAttribute("data-style", s);
+        var theme = saved || (prefersDark ? "dark" : "light");
+        el.setAttribute("data-theme", theme);
       } catch (e) { }
     })();
   </script>

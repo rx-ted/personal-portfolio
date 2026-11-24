@@ -6,10 +6,8 @@
    whole site. Everything below them is the layout, which already works.
 
    Table of contents:
-     1. THEME VARIABLES   ← change colours here (or pick a palette in config.js)
-     2. PALETTES          ← the 7 ready-made accent colours
-     3b. LAYOUT STYLE     ← "soft" / "flat" — switch the whole look
-     3. DARK MODE         ← colours used when dark mode is on
+     1. THEME VARIABLES   ← Muyu light theme (brand colours + semantic tokens)
+     2. DARK MODE         ← Muyu dark theme
      4. BASE & RESET
      5. LAYOUT HELPERS
      6. SKIP LINK & FOCUS

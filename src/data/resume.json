@@ -38,8 +38,6 @@
       "url": ""
     },
     "theme": {
-      "palette": "slate",
-      "style": "soft",
       "defaultMode": "auto",
       "font": "system"
     },
@@ -390,7 +388,6 @@
               }
             ]
           },
-
           {
             "featured": true,
             "title": "Portfolio — 个人作品集网站",
@@ -515,27 +512,15 @@
         "cmdkGroupLinks": "链接",
         "cmdkTop": "返回顶部（页面）",
         "cmdkToggleTheme": "切换浅色 / 深色模式",
-        "cmdkAccent": "强调色",
-        "cmdkStyle": "布局风格",
-        "cmdkStyleSoft": "柔和（圆角）",
-        "cmdkStyleFlat": "扁平（编辑感）",
         "cmdkCopyEmail": "复制邮箱地址",
         "cmdkSendEmail": "发送邮件",
         "cmdkOpen": "打开",
-        "toastAccent": "强调色：",
-        "toastStyle": "布局风格：",
         "switchLanguage": "切换语言",
-        "settings": "设置",
-        "settingsPanelAria": "设置面板",
         "close": "关闭",
-        "colourTheme": "配色主题",
-        "layoutStyle": "布局风格",
         "exportPdfPreview": "导出 PDF 预览",
         "downloadPdf": "下载 PDF",
         "guideAria": "开始使用",
-        "guideCloseAria": "隐藏此入门提示",
-        "styleSoftLabel": "柔和",
-        "styleFlatLabel": "扁平"
+        "guideCloseAria": "隐藏此入门提示"
       }
     },
     "en": {
@@ -1004,27 +989,15 @@
         "cmdkGroupLinks": "Links",
         "cmdkTop": "Top of page",
         "cmdkToggleTheme": "Toggle light / dark mode",
-        "cmdkAccent": "Accent colour",
-        "cmdkStyle": "Layout style",
-        "cmdkStyleSoft": "Soft (rounded)",
-        "cmdkStyleFlat": "Flat (editorial)",
         "cmdkCopyEmail": "Copy email address",
         "cmdkSendEmail": "Send an email",
         "cmdkOpen": "Open",
-        "toastAccent": "Accent colour:",
-        "toastStyle": "Layout style:",
         "switchLanguage": "Switch language",
-        "settings": "Settings",
-        "settingsPanelAria": "Settings panel",
         "close": "Close",
-        "colourTheme": "Colour theme",
-        "layoutStyle": "Layout style",
         "exportPdfPreview": "Export PDF preview",
         "downloadPdf": "Download PDF",
         "guideAria": "Getting started",
-        "guideCloseAria": "Hide this getting-started note",
-        "styleSoftLabel": "Soft",
-        "styleFlatLabel": "Flat"
+        "guideCloseAria": "Hide this getting-started note"
       }
     }
   }

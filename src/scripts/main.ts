@@ -6,7 +6,6 @@ import {
   setupProjectFilters,
 } from './interactions';
 import { renderPage } from './render';
-import { setupSettingsPanel } from './settings';
 import { initState } from './state';
 import { initThemeAndMeta } from './utils';
 
@@ -18,7 +17,6 @@ if (!(window as any).SITE) {
   initThemeAndMeta();
   renderPage();
   setupInteractions();
-  setupSettingsPanel();
   setupCopyEmail();
   setupProjectFilters();
   setupContactForm();

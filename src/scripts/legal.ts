@@ -1,7 +1,6 @@
 import { setupCommandPalette } from './command-palette';
 import { setupCopyEmail, setupInteractions } from './interactions';
 import { renderFooter, renderNav } from './render';
-import { setupSettingsPanel } from './settings';
 import { initState } from './state';
 import { initThemeAndMeta } from './utils';
 
@@ -16,7 +15,6 @@ if (!(window as any).SITE) {
   if (navbar) navbar.innerHTML = renderNav();
   if (footer) footer.innerHTML = renderFooter();
   setupInteractions();
-  setupSettingsPanel();
   setupCopyEmail();
   setupCommandPalette();
 }

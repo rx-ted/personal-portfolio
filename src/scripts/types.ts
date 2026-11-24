@@ -5,8 +5,6 @@ export interface SiteUI {
 
 export interface SiteConfig {
   theme?: {
-    palette?: string;
-    style?: string;
     defaultMode?: string;
     font?: string;
   };

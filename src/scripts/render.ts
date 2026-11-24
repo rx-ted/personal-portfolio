@@ -1,5 +1,5 @@
 import { icon } from './icons';
-import { PALETTES, SITE, STYLES, UI } from './state';
+import { SITE, UI } from './state';
 import { esc, extAttr, formatDate, socialLinks } from './utils';
 
 /* RENDER: navbar */
@@ -18,45 +18,6 @@ export function renderNav(): string {
   const links = sectionLinks;
   const showToggle = SITE.nav?.showThemeToggle !== false;
   const showCmdk = SITE.nav?.commandPalette !== false;
-
-  const paletteNames: Record<string, string> = {
-    slate: 'Slate',
-    forest: 'Forest',
-    sunset: 'Sunset',
-    violet: 'Violet',
-    rose: 'Rose',
-    ocean: 'Ocean',
-    mono: 'Mono',
-  };
-  const paletteBtns = (PALETTES as readonly string[])
-    .map(
-      (p) =>
-        '<button type="button" class="appearance-swatch" data-palette="' +
-        esc(p) +
-        '" title="' +
-        esc(paletteNames[p] || p) +
-        '" aria-label="' +
-        esc(paletteNames[p] || p) +
-        '"><span class="appearance-swatch__dot appearance-swatch__dot--' +
-        esc(p) +
-        '"></span></button>',
-    )
-    .join('');
-  const styleBtns = (STYLES as readonly string[])
-    .map((s) => {
-      const label =
-        s === 'flat'
-          ? UI.styleFlatLabel || UI.cmdkStyleFlat || 'Flat'
-          : UI.styleSoftLabel || UI.cmdkStyleSoft || 'Soft';
-      return (
-        '<button type="button" class="appearance-segment" data-style="' +
-        esc(s) +
-        '">' +
-        esc(label) +
-        '</button>'
-      );
-    })
-    .join('');
 
   const lang = SITE.lang as any;
   const langOpts = lang?.options ? lang.options : [];
@@ -102,25 +63,7 @@ export function renderNav(): string {
         '<span class="cmdk-open__hint" aria-hidden="true"><kbd>⌘</kbd><kbd>K</kbd></span>' +
         '</button>'
       : '') +
-    '<div class="appearance-wrap">' +
-    '<button class="icon-btn appearance-toggle" id="appearance-toggle" type="button" aria-label="' +
-    esc(UI.settings || 'Appearance') +
-    '" aria-expanded="false" aria-controls="appearance-panel">' +
-    icon('palette') +
-    '</button>' +
-    '<div class="appearance-panel" id="appearance-panel" hidden>' +
-    '<div class="appearance-item"><div class="appearance-item__label">' +
-    esc(UI.colourTheme || 'Color theme') +
-    '</div><div class="appearance-swatches">' +
-    paletteBtns +
-    '</div></div>' +
-    '<div class="appearance-item"><div class="appearance-item__label">' +
-    esc(UI.layoutStyle || 'Layout style') +
-    '</div><div class="appearance-segments">' +
-    styleBtns +
-    '</div></div>' +
-    '</div>' +
-    '</div>' +
+    '' +
     langBtn +
     '<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="' +
     esc(UI.openMenu) +
