@@ -1,33 +1,33 @@
 /* =====================================================================
-   1. THEME VARIABLES  —  Muyu light / dark
+   1. THEME VARIABLES  —  Light / Dark
    ---------------------------------------------------------------------
-   Muyu brand theme (forest green, moss, warm ivory). The site keeps its
+   Comfortable neutral palette (warm paper + slate blue). The site keeps
    existing CSS variable names so components work unchanged; values are
-   mapped from the Muyu semantic palette.
+   mapped from the semantic palette below.
    ===================================================================== */
 :root,
 :root[data-theme="light"] {
   color-scheme: light;
 
-  /* Muyu semantic tokens */
-  --muyu-background: #f2efe6;
-  --muyu-surface: #faf9f5;
-  --muyu-surface-secondary: #e8e6dc;
-  --muyu-foreground: #252923;
-  --muyu-muted-foreground: #555c54;
-  --muyu-primary: #20372e;
-  --muyu-primary-foreground: #f2efe6;
-  --muyu-secondary: #e8e6dc;
-  --muyu-accent: #788c78;
-  --muyu-border: #d8d7cc;
-  --muyu-muted: #eae8df;
-  --muyu-link: #385c48;
-  --muyu-success: #39734f;
-  --muyu-warning: #a87532;
-  --muyu-destructive: #b94b45;
-  --muyu-info: #527a91;
+  /* Semantic tokens */
+  --muyu-background: #fcfcfc;
+  --muyu-surface: #fcfcfa;
+  --muyu-surface-secondary: #efeeea;
+  --muyu-foreground: #24292f;
+  --muyu-muted-foreground: #5c6670;
+  --muyu-primary: #3f6a7f;
+  --muyu-primary-foreground: #f7f9fa;
+  --muyu-secondary: #efeeea;
+  --muyu-accent: #7f93a3;
+  --muyu-border: #d9dde1;
+  --muyu-muted: #ecebe8;
+  --muyu-link: #356f8a;
+  --muyu-success: #4f8a68;
+  --muyu-warning: #b07a3a;
+  --muyu-destructive: #c45b55;
+  --muyu-info: #5b86a3;
 
-  /* Site tokens mapped to Muyu */
+  /* Site tokens mapped to semantic palette */
   --bg: var(--muyu-background);
   --bg-subtle: var(--muyu-surface-secondary);
   --card: var(--muyu-surface);
@@ -54,9 +54,9 @@
 
   /* Shadows */
   --shadow-sm:
-    0 1px 2px rgba(37, 41, 35, 0.05), 0 1px 3px rgba(37, 41, 35, 0.04);
-  --shadow-md: 0 10px 30px rgba(37, 41, 35, 0.07);
-  --shadow-lg: 0 24px 60px rgba(37, 41, 35, 0.12);
+    0 1px 2px rgba(36, 41, 47, 0.05), 0 1px 3px rgba(36, 41, 47, 0.04);
+  --shadow-md: 0 10px 30px rgba(36, 41, 47, 0.07);
+  --shadow-lg: 0 24px 60px rgba(36, 41, 47, 0.1);
 
   /* Animation timing */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -68,22 +68,22 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
 
-  --muyu-background: #171f1b;
-  --muyu-surface: #202b24;
-  --muyu-surface-secondary: #2a362d;
-  --muyu-foreground: #eae9df;
-  --muyu-muted-foreground: #b9c0b5;
-  --muyu-primary: #788c78;
-  --muyu-primary-foreground: #171f1b;
-  --muyu-secondary: #2a362d;
-  --muyu-accent: #a58b70;
-  --muyu-border: #38443a;
-  --muyu-muted: #29332c;
-  --muyu-link: #a9bda9;
-  --muyu-success: #82b894;
-  --muyu-warning: #d6ad6f;
-  --muyu-destructive: #e28a82;
-  --muyu-info: #8fb8ce;
+  --muyu-background: #15191d;
+  --muyu-surface: #1d2329;
+  --muyu-surface-secondary: #262d35;
+  --muyu-foreground: #e7eaee;
+  --muyu-muted-foreground: #aab4bf;
+  --muyu-primary: #8cb6ca;
+  --muyu-primary-foreground: #15191d;
+  --muyu-secondary: #262d35;
+  --muyu-accent: #95a7b6;
+  --muyu-border: #36404a;
+  --muyu-muted: #232a31;
+  --muyu-link: #9cc4d8;
+  --muyu-success: #8bc4a0;
+  --muyu-warning: #d8b06a;
+  --muyu-destructive: #e28a84;
+  --muyu-info: #9bc5de;
 
   --bg: var(--muyu-background);
   --bg-subtle: var(--muyu-surface-secondary);
@@ -98,7 +98,7 @@
   --highlight: var(--muyu-link);
   --on-accent: var(--muyu-primary-foreground);
 
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
-  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.45);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.4);
 }

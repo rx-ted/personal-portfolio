@@ -1,0 +1,49 @@
+---
+/**
+ * Ad slot component (Google AdSense).
+ * Configure PUBLIC_ADSENSE_CLIENT (and optionally PUBLIC_ADSENSE_SLOT) in env.
+ * Renders only in production when configured. Use sparingly (e.g. one slot).
+ */
+interface Props {
+  slot?: string;
+  format?: string;
+  responsive?: boolean;
+  class?: string;
+  label?: string;
+}
+
+const client = import.meta.env.PUBLIC_ADSENSE_CLIENT;
+const enabled =
+  import.meta.env.PROD && typeof client === 'string' && client.length > 0;
+const {
+  slot = import.meta.env.PUBLIC_ADSENSE_SLOT || '',
+  format = 'auto',
+  responsive = true,
+  class: className = '',
+  label = 'Advertisement',
+} = Astro.props;
+const adSlot = typeof slot === 'string' ? slot : '';
+---
+{enabled && client && (
+  <aside class:list={['ad-slot', className]} aria-label={label}>
+    <script
+      is:inline
+      async
+      src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(client)}`}
+      crossorigin="anonymous"
+    ></script>
+    {adSlot && (
+      <>
+        <ins
+          class="adsbygoogle"
+          style="display:block"
+          data-ad-client={client}
+          data-ad-slot={adSlot}
+          data-ad-format={format}
+          data-full-width-responsive={responsive ? 'true' : 'false'}
+        ></ins>
+        <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </>
+    )}
+  </aside>
+)}

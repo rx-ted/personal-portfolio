@@ -16,7 +16,7 @@ export function setupInteractions() {
       dark ? UI.switchToLight : UI.switchToDark,
     );
     const tc = document.querySelector('meta[name="theme-color"]');
-    if (tc) tc.setAttribute('content', dark ? '#171f1b' : '#f2efe6');
+    if (tc) tc.setAttribute('content', dark ? '#15191d' : '#fcfcfc');
   }
   paintToggle();
   if (themeToggle) {

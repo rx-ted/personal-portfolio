@@ -1,13 +1,16 @@
 ---
+import Ads from '../components/integrations/Ads.astro';
+import Analytics from '../components/integrations/Analytics.astro';
 import type { Locale } from '../site';
 import '../styles/index.css';
 
 interface Props {
   locale: Locale;
   site: any;
+  showAds?: boolean;
 }
 
-const { locale, site } = Astro.props;
+const { locale, site, showAds = false } = Astro.props;
 const ui = site.ui || {};
 const s = site.site || {};
 const title = s.title || '';
@@ -62,7 +65,7 @@ const sectionNavAria = ui.sectionNavAria || 'Section navigation';
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/assets/img/icon-192.svg" />
   <link rel="manifest" href="/site.webmanifest" />
-  <meta name="theme-color" content="#f2efe6" />
+  <meta name="theme-color" content="#fcfcfc" />
 
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
 
@@ -75,11 +78,12 @@ const sectionNavAria = ui.sectionNavAria || 'Section navigation';
         var theme = saved || (prefersDark ? "dark" : "light");
         el.setAttribute("data-theme", theme);
         var meta = document.querySelector('meta[name="theme-color"]');
-        if (meta) meta.setAttribute("content", theme === "dark" ? "#171f1b" : "#f2efe6");
+        if (meta) meta.setAttribute("content", theme === "dark" ? "#15191d" : "#fcfcfc");
       } catch (e) { }
     })();
   </script>
 
+  <Analytics />
 </head>
 
 <body>
@@ -88,6 +92,7 @@ const sectionNavAria = ui.sectionNavAria || 'Section navigation';
   <header id="navbar" class="navbar" aria-label={navAria}></header>
   <nav id="dot-rail" class="dot-rail" aria-label={sectionNavAria} hidden></nav>
   <main id="content"></main>
+  {showAds && <Ads />}
   <footer id="site-footer" class="footer"></footer>
   <button id="back-to-top" class="back-to-top" type="button" aria-label={backToTopLabel} hidden></button>
 

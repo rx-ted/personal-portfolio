@@ -12,7 +12,7 @@ A bilingual (English / Chinese) personal portfolio/resume site built with **Astr
 
 - **Bilingual routes**: `/` (English) and `/zh/` (Chinese)
 - **JSON-driven content**: resume and site content centralized in `src/data/resume.json`, assembled via `src/site/*` for multiple callers
-- **Theme & appearance**: Muyu light/dark theme with brand semantic tokens
+- **Theme & appearance**: comfortable light/dark theme with semantic CSS tokens
 - **Interactive UI**: command palette, language switching, and print/PDF-friendly export
 - **Astro + TypeScript**: modular client scripts in `src/scripts/*.ts` with static build output
 
@@ -38,6 +38,21 @@ npm run dev      # Start local dev server
 npm run build    # Type-check and build (output: dist/)
 npm run preview  # Preview production build
 ```
+
+## Environment Variables
+
+Copy `.env.example` to `.env` for local reference (or configure the same variables in your deployment platform). All integrations are optional and only load in production when configured.
+
+| Variable                        | Purpose                                                                                               |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `PUBLIC_CF_WEB_ANALYTICS_TOKEN` | Cloudflare Web Analytics token. Enables site analytics when set.                                      |
+| `PUBLIC_ADSENSE_CLIENT`         | Google AdSense client ID (e.g. `ca-pub-xxxxxxxxxxxxxxxx`). Enables ad script/slot rendering when set. |
+| `PUBLIC_ADSENSE_SLOT`           | (Optional) Default AdSense ad slot ID used by `Ads.astro`.                                            |
+
+> Notes:
+> - Analytics is mounted globally in layouts (`OriginalLayout.astro` / `LegalLayout.astro`).
+> - Ad slots are **opt-in per page** (`showAds={true}`) and should be used sparingly.
+> - When enabling ads/analytics, review CSP settings in layouts and update privacy/terms content as needed.
 
 ## 许可证
 

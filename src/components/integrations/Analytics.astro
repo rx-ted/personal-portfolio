@@ -1,0 +1,19 @@
+---
+/**
+ * Cloudflare Web Analytics
+ * Configure PUBLIC_CF_WEB_ANALYTICS_TOKEN in the deployment environment.
+ * Only loads in production to avoid local/dev noise.
+ */
+const token = import.meta.env.PUBLIC_CF_WEB_ANALYTICS_TOKEN;
+const enabled =
+  import.meta.env.PROD && typeof token === 'string' && token.length > 0;
+const beacon = JSON.stringify({ token });
+---
+{enabled && (
+  <script
+    is:inline
+    defer
+    src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon={beacon}
+  ></script>
+)}
