@@ -1,6 +1,29 @@
-# Allow all search engines to index the whole site.
+# Allow search engines to crawl the site.
+# Covers Google, Bing, Baidu, Yandex, DuckDuckGo, and others.
 User-agent: *
 Allow: /
 
-# 👉 EDIT — change this to your real address once your site is live.
+# Major search engine bots (explicitly allowed)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+# Sitemap (canonical domain)
 Sitemap: https://19981204.xyz/sitemap.xml
